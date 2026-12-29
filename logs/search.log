@@ -1,0 +1,6 @@
+search.c randomized DFS, nice -n 10, 2026-12-29.
+Success: ./search 2 1 60 1 2000000 20 200 witness.txt -> restart 0, 2818 nodes, found.
+Witness max prefix ratio 4417/2209 = 1.999547... attained at k=47 (b_47=4417).
+Failed heuristic attempts (NOT exclusions): V=1.9,1.85,1.8,1.75,1.7,1.65,1.6 (30s timeouts,
+several seeds/spreads), V=1.95 seeds 21-23, V=2 N=65/70/80/90/100 timeouts,
+beam search and simulated annealing pilots at V=1.85-1.9 did not reach n=60.
